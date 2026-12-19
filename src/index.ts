@@ -62,7 +62,7 @@ app.command('/winston', async ({ command, ack, respond }) => {
   // Acknowledge command request
   await ack();
 
-  await respond(`${command.text} dingus`);
+  await respond(`${command.text} https://hackclub.enterprise.slack.com/files/U081WN0MA56/F0CTY1Y0YJF/unfortunate_event.png`);
 });
 
 export default {fetch: receiver.fetch};
