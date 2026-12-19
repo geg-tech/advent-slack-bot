@@ -58,4 +58,11 @@ app.message(`meow`, async ({ message, say}) => {
     await say(`mrrp :neocat_pat:`);
 });
 
+app.command('/winston', async ({ command, ack, respond }) => {
+  // Acknowledge command request
+  await ack();
+
+  await respond(`${command.text} dingus`);
+});
+
 export default {fetch: receiver.fetch};
